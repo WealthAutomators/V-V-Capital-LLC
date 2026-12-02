@@ -247,7 +247,7 @@ export const promotionalBanner: PromoBanner = {
 export const aboutSection = {
   title: "An edit, not an inventory.",
   description:
-    "V&V Capital LLC selects goods for home, work, travel, and everyday life. We are based in Southampton, Pennsylvania, and we buy the way we live: with attention, and without excess.",
+    "V&V Capital LLC selects goods for home, work, travel, and everyday life. We buy the way we live: with attention, and without excess.",
   checklist: [
     "Design, utility, quality, everyday relevance",
     "A concise assortment across the house",

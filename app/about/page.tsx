@@ -25,8 +25,8 @@ export default function AboutPage() {
           </div>
           <PageSection title="Our Story">
             <p>
-              V&amp;V Capital LLC began as a private edit — objects chosen for a house in
-              Southampton, Pennsylvania, and for the people who live the way we do: with
+              V&amp;V Capital LLC began as a private edit — objects chosen for a real home,
+              and for the people who live the way we do: with
               attention, and without excess.
             </p>
             <p className="mt-4">
@@ -36,7 +36,7 @@ export default function AboutPage() {
               product.
             </p>
             <p className="mt-4">
-              From {company.address.street}, {company.address.city}, we ship a concise
+              We ship a concise
               assortment nationwide. The rooms we have in mind are contemporary American —
               the sort of houses found along the Main Line and in Bucks County — without the
               costume of either.

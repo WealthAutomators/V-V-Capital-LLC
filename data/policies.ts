@@ -201,7 +201,7 @@ export const privacyPolicy = {
     },
     {
       title: "Contact",
-      content: `For privacy-related inquiries, contact us at ${company.email} or write to: ${company.name}, ${company.address.street}, ${company.address.city}, ${company.address.state} ${company.address.zip}.`,
+      content: `For privacy-related inquiries, contact us at ${company.email}.`,
     },
   ],
 };
@@ -238,7 +238,7 @@ export const termsPolicy = {
     {
       title: "Governing Law",
       content:
-        "These terms are governed by the laws of the Commonwealth of Pennsylvania, United States. Any disputes shall be resolved in the courts of Bucks County, Pennsylvania.",
+        "These terms are governed by the laws of the Commonwealth of Pennsylvania, United States. Any disputes shall be resolved in the courts of Pennsylvania.",
     },
   ],
 };

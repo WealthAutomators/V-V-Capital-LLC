@@ -33,7 +33,6 @@ export const metadata: Metadata = {
     "home goods",
     "kitchen",
     "travel",
-    "Southampton PA",
   ],
   authors: [{ name: company.name }],
   openGraph: {
@@ -60,14 +59,6 @@ const jsonLd = {
   email: company.email,
   url: siteUrl,
   image: "/logo/logo.svg",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: "US",
-  },
   openingHours: "Mo-Fr 09:00-18:00",
 };
 

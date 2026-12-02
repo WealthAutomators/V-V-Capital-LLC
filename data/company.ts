@@ -5,13 +5,6 @@ export const company = {
   description:
     "V&V Capital LLC is a contemporary American lifestyle retailer offering thoughtfully selected goods for home, work, travel, and everyday life.",
   email: "vandvcapitalllc@gmail.com",
-  address: {
-    street: "159 Edwards Dr",
-    city: "Southampton",
-    state: "PA",
-    zip: "18966",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/vandvcapitalllc",
     facebook: "https://facebook.com/vandvcapitalllc",
