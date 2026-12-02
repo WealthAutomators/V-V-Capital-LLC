@@ -62,7 +62,7 @@ export const testimonials: Testimonial[] = [
     name: "Sophie W.",
     rating: 5,
     text: "Got the Studio Yoga Mat as a gift for my sister and ended up wanting one myself. What won us both over: closed-cell surface.",
-    location: "Southampton, PA",
+    location: "Austin, TX",
   },
   {
     id: "10",
