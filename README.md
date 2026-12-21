@@ -3,8 +3,6 @@
 A contemporary American lifestyle retailer — thoughtfully selected goods for home, work, travel, and everyday life.
 
 **V&V Capital LLC**  
-159 Edwards Dr  
-Southampton, PA 18966  
 vandvcapitalllc@gmail.com
 
 This storefront is a visual and catalog transformation of the existing ecommerce engine (Next.js App Router, TypeScript, Tailwind CSS). There is no backend and no live payment processing.
